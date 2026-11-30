@@ -134,3 +134,4 @@ public class Main {
         System.out.println("Hay 10 unidades de " + laptop.getNombre() + "?: " + laptop.verificarDisponibilidad(10));
     }
 }
+// Rama desarrollo-polimorfismo con pruebas
